@@ -34,6 +34,8 @@ jobs:
         run: python3 media-publish/205-07/restore.py
       - name: Add the next complete reviewed AVIF sets without changing existing photographs
         run: python3 media-publish/205-08/restore.py
+      - name: Add the next complete reviewed AVIF sets without changing existing photographs
+        run: python3 media-publish/205-09/restore.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
