@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -16,6 +17,8 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@v4
       - name: Restore exactly verified immutable AVIF assets
@@ -49,8 +52,18 @@ jobs:
       - name: Add the next complete reviewed AVIF sets without changing existing photographs
         run: python3 media-publish/205-15/restore.py
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - id: upload-pages
+        uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: _site
+      - name: Wait for this attempt's Pages artifact metadata
+        timeout-minutes: 2
+        uses: ./.github/actions/wait-pages-artifact
+        with:
+          artifact-name: ${{ env.PAGES_ARTIFACT_NAME }}
+          artifact-id: ${{ steps.upload-pages.outputs.artifact_id }}
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
