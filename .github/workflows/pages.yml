@@ -53,6 +53,8 @@ jobs:
         run: python3 media-publish/205-15/restore.py
       - name: Add the reviewed compact sofa studio sets without changing the existing catalogue
         run: python3 media-publish/studio-sets-v206-01/restore.py
+      - name: Add only reviewed inside-corner front covers with exact source preservation
+        run: python3 media-publish/front-covers-v207-01/restore.py --site _site
       - uses: actions/configure-pages@v5
       - id: upload-pages
         uses: actions/upload-pages-artifact@v4
