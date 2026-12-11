@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f5">
+<title>İçerik Stüdyosu — SO·MASS</title>
+<meta name="description" content="SO·MASS’ın onaylı içeriklerini izleyin, paylaşın ve indirin. SOFF koleksiyonunda 11 dikey film.">
+<meta property="og:title" content="SO·MASS — İçerik Stüdyosu">
+<meta property="og:description" content="SOFF koleksiyonunu keşfedin. 11 film, tek tek veya tek pakette.">
+<meta property="og:image" content="https://baharercili.github.io/somass-sofa-media/icerik-studyosu/ilk-film.jpg">
+<style>
+:root{color-scheme:light;--ink:#26362b;--green:#354f39;--gray:#626759;--paper:#faf9f5;--line:#d8dbd0;font:16px/1.45 'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}button,input,select,a{color:inherit;font:inherit}button,select{cursor:pointer}button{background:none;border:0;padding:0}a{text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}button:hover,a:hover{color:#526d51}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #9c653b;outline-offset:4px}svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}svg.defs{position:absolute;width:0;height:0;overflow:hidden}[hidden]{display:none!important}
+.shell{max-width:1390px;margin:auto;padding:0 clamp(20px,4.6vw,78px) 40px}
+header,footer,.split,.actions,.brand,.ctrl{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:24px 0 21px;border-bottom:1px solid var(--line)}.brand{font-size:22px;letter-spacing:-.055em;font-weight:650;line-height:1}.brand b{color:#926237}.brand small{letter-spacing:0;font-size:15px;font-weight:400;padding-left:15px;border-left:1px solid #c0c5b9;color:#49594c;line-height:1.2}
+.share,.action,.all{display:inline-flex;justify-content:center;align-items:center;gap:8px;font-size:14px;font-weight:500;min-height:40px}.share{padding:4px 0}.all,.action{border-radius:8px;background:var(--green);color:#fff;padding:12px 18px;line-height:1.3}.all:hover,.action:hover{background:#233a2b;color:white}.split{margin:27px 0 22px;align-items:end;flex-wrap:wrap}.heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.045em;line-height:1.1}h1{font-size:clamp(36px,4.3vw,66px)}.info,.format,footer{color:var(--gray);font-size:14px}.info{white-space:nowrap}main{display:grid;grid-template-columns:minmax(285px, .9fr) minmax(0,1.9fr);gap:clamp(28px,4.4vw,70px);align-items:start}.player{position:sticky;top:20px;scroll-margin-top:14px;min-width:0}.stage{position:relative;isolation:isolate;margin:auto;background:#efe8df;overflow:hidden;border-radius:12px}.stage video,.stage img{display:block;width:100%;height:100%;object-fit:contain;margin:auto;aspect-ratio:9/16;max-height:max(380px,calc(100svh - 265px));background:#efe8df}.stage:has(video:not([hidden])){max-width:max(214px,calc((100svh - 265px)*.5625))}.stage img{aspect-ratio:4/5}
+.ctrl{margin:17px 0 7px}.arrows{display:flex;gap:6px}.arrows button{border-radius:50%;border:1px solid var(--line);width:37px;height:37px}.arrows button:hover{background:#efeee5}h2{font-size:clamp(24px,2.2vw,35px);line-height:1.09}.actions{justify-content:flex-start;gap:10px 18px;flex-wrap:wrap;margin-top:14px}.action{padding:10px 15px}.actions .share{font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px clamp(12px,1.5vw,24px)}.card{display:block;text-align:left;min-width:0;align-self:start}.preview{display:block;position:relative;isolation:isolate;overflow:hidden;border-radius:9px;aspect-ratio:2/3;background:#eee8dd}.preview img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0;transition:transform .36s ease}.card:hover img{transform:scale(1.04)}.badge,.play{position:absolute;border-radius:50%;display:grid;place-items:center;z-index:1}.badge{top:11px;left:11px;font:500 12px/1 'Helvetica Neue',Arial,sans-serif;color:#3e4a3e;background:#fffdf5de;width:31px;height:31px}.play{right:11px;bottom:11px;width:34px;height:34px;color:white;background:#2c382ea6}.play svg{width:15px;height:15px;fill:currentColor;stroke-width:1}.card[aria-current=true] .preview{outline:2px solid var(--green);outline-offset:3px}.card[aria-current=true] .badge,.card[aria-current=true] .play{background:var(--green);color:white}.card strong{display:block;font-size:16px;line-height:1.23;margin:12px 0 3px;font-weight:500;letter-spacing:-.02em}.card small{color:var(--gray);font-size:13px}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:10px;color:var(--gray);font-size:13px}summary{cursor:pointer}details p{margin-top:10px;font-variant-numeric:tabular-nums;line-height:1.8}footer{margin-top:46px;padding-top:19px;border-top:1px solid var(--line)}#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:10;padding:11px 18px;border-radius:8px;background:var(--ink);color:white;font-size:14px;box-shadow:0 7px 22px #30352325}#toast:empty{display:none}#error{font-size:14px;color:#903b24;margin:10px 0}#series{margin-top:15px;padding:8px;border:1px solid var(--line);background:var(--paper)}
+@media(min-width:1480px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1000px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}main{grid-template-columns:minmax(266px,.9fr) minmax(0,1.25fr)}.actions{gap:6px 14px}}
+@media(max-width:715px){header{padding:18px 0}.brand{font-size:20px;gap:10px}.brand small{font-size:13px;padding-left:10px}header .share span{display:none}header .share{min-height:32px;width:32px}.shell{max-width:530px;padding:0 18px 28px}.split{margin:20px 0 17px;align-items:center;gap:12px}.heading{display:block}.info{margin-top:5px;font-size:13px}h1{font-size:36px}.all{font-size:13px;padding:10px 11px}.all svg{width:16px}main{display:block}.player{position:static;margin-bottom:25px}.stage video,.stage img{max-height:55svh}.stage:has(video:not([hidden])){max-width:100%;background:#efe8df}.stage video{max-width:100%;background:#efe8df}.ctrl{margin-top:13px}.actions{margin-top:10px}.gallery{gap:19px 14px}.card strong{font-size:15px}.badge{left:8px;top:8px}.play{bottom:8px;right:8px}.preview{aspect-ratio:2/3}.card small{font-size:12px}footer{margin-top:27px}}
+@media(prefers-reduced-motion:reduce){.preview img{transition:none}.card:hover img{transform:none}}
+</style>
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M9.5 14.5l5-5M7.5 10.5 5 13a4.25 4.25 0 0 0 6 6l2.5-2.5M10.5 7.5 13 5a4.25 4.25 0 0 1 6 6l-2.5 2.5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+</defs></svg>
+<div class="shell">
+<header><a class="brand" href="./"><span>SO<b>·</b>MASS</span><small>İçerik Stüdyosu</small></a><button class="share" id="share-all" aria-label="Stüdyo bağlantısını kopyala"><svg><use href="#link"/></svg><span>Stüdyoyu paylaş</span></button></header>
+<select id="series" aria-label="Koleksiyon" hidden></select>
+<div class="split"><div class="heading"><h1 id="headline">SOFF</h1><p class="info" id="info"></p></div><a class="all" id="download-all"><svg><use href="#down"/></svg><span></span></a></div>
+<main><section class="player" id="player" aria-labelledby="title">
+<div class="stage"><video playsinline controls preload="metadata" id="movie" aria-label="Seçili film"></video><img id="still" hidden alt=""></div>
+<p id="error" role="alert" hidden>Film açılamadı. Aşağıdaki bağlantıdan MP4 dosyasını indirebilirsin.</p>
+<div class="ctrl"><h2 id="title" aria-live="polite"></h2><div class="arrows"><button id="before" aria-label="Önceki içerik"><svg><use href="#prev"/></svg></button> <button id="after" aria-label="Sonraki içerik"><svg><use href="#next"/></svg></button></div></div>
+<p id="meta" class="format"></p>
+<div class="actions"><a class="action" download id="download"><svg><use href="#down"/></svg><span></span></a><button class="share" id="copy"><svg><use href="#link"/></svg>Bağlantıyı kopyala</button></div>
+<details id="details"><summary>Yerleşim kodları</summary><p id="codes"></p></details>
+</section>
+<section id="gallery" class="gallery" aria-label="Onaylı içerikler"></section></main>
+<footer><span>SO·MASS</span><a href="#player">Oynatıcıya dön ↑</a></footer></div><div id="toast" role="status"></div>
+<template id="tile"><button class="card" aria-controls="player"><span class="preview"><img alt="" decoding="async"><span class="badge"></span><span class="play"><svg><use href="#play"/></svg></span></span><strong></strong><small></small></button></template>
+<script>
+const catalogue=/*CATALOGUE*/[];
+const el=id=>document.getElementById(id), gallery=el('gallery'),movie=el('movie'), still=el('still'), chooser=el('series');
+let collection, selected, timer;
+function choose(n,play=false,scroll=false,record=true){
+ const items=collection.items;
+ selected=(n+items.length)%items.length;
+ const item=items[selected],film=item.type==='film';
+ movie.pause();movie.hidden=!film;still.hidden=film;el('error').hidden=true;
+ if(film){movie.poster=item.poster;movie.src=item.source;movie.setAttribute('aria-label',item.title);if(play)movie.play().catch(()=>{});}
+ else{movie.removeAttribute('src');movie.load();still.src=item.source;still.alt=item.title;}
+ el('title').textContent=item.title;document.title=item.title+' — '+collection.title+' · İçerik Stüdyosu';
+ el('meta').textContent=film?[item.duration+' sn','9:16',item.layouts?item.layouts+' yerleşim':''].filter(Boolean).join(' · '):'Görsel';
+ el('download').href=item.source;el('download').download=item.source;el('download').querySelector('span').textContent=film?'MP4 indir':'Görseli indir';
+ el('codes').textContent=(item.codes||[]).join(' · ');el('details').hidden=!item.codes?.length;el('details').open=false;
+ Array.from(gallery.children).forEach((b,i)=>b.setAttribute('aria-current',String(selected===i)));
+ if(record){const url=new URL(location.href);url.search='';url.hash='';url.searchParams.set('film',item.id);history.replaceState(null,'',url)}
+ if(scroll&&matchMedia('(max-width:715px)').matches)el('player').scrollIntoView({block:'start'});
+}
+function load(index,id){
+ chooser.value=String(index);collection=catalogue[index];gallery.replaceChildren();
+ const entries=collection.items,allFilms=entries.every(a=>a.type==='film');
+ el('headline').textContent=collection.title;el('info').textContent=[collection.subtitle,entries.length+(allFilms?' film':' içerik')].filter(Boolean).join(' · ');
+ el('download-all').href=collection.archive;el('download-all').querySelector('span').textContent=allFilms?entries.length+' filmi indir · ZIP':'Tümünü indir · ZIP';
+ entries.forEach((item,i)=>{const card=el('tile').content.firstElementChild.cloneNode(true);card.querySelector('img').src=item.poster;card.querySelector('.badge').textContent=String(i+1).padStart(2,'0');card.querySelector('strong').textContent=item.title;card.querySelector('small').textContent=item.layouts?item.layouts+' yerleşim':'Görsel';card.querySelector('.play').hidden=item.type!=='film';card.onclick=()=>choose(i,true,true);gallery.append(card)});
+ choose(Math.max(0,entries.findIndex(item=>item.id===id)),false,false,!!id)
+}
+async function copy(link){
+ try{await navigator.clipboard.writeText(link);el('toast').textContent='Bağlantı kopyalandı';clearTimeout(timer);timer=setTimeout(()=>el('toast').textContent='',2200)}
+ catch{window.prompt('Bağlantıyı kopyala',link)}
+}
+chooser.hidden=catalogue.length<2;catalogue.forEach((c,i)=>chooser.add(new Option(c.title+' · '+c.subtitle,i)));chooser.onchange=()=>load(+chooser.value,catalogue[+chooser.value].items[0].id);
+el('after').onclick=()=>choose(selected+1,true);el('before').onclick=()=>choose(selected-1,true);
+el('copy').onclick=()=>{const link=new URL('./',location.href);link.searchParams.set('film',collection.items[selected].id);copy(link.href)};
+el('share-all').onclick=()=>copy(new URL('./',location.href).href);
+movie.onerror=()=>{if(movie.hasAttribute('src'))el('error').hidden=false};
+const initial=new URL(location.href).searchParams.get('film');
+load(Math.max(0,catalogue.findIndex(c=>c.items.some(a=>a.id===initial))),initial);
+</script></body></html>
